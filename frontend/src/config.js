@@ -5,8 +5,8 @@ export const DONATION_METHODS = [
     name: "Commercial Bank of Ethiopia",
     shortName: "CBE",
     icon: "🏦",
-    accountNumber: "1000749943727",
-    accountHolder: "KALKIDAN BEZAWORK",
+    accountNumber: "1000820697988",
+    accountHolder: "Bitaniya yidegif and/or Kalkidan Bezawork",
     color: "blue",
   },
 ];
